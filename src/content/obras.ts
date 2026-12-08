@@ -599,6 +599,22 @@ export const OBRAS_3D: Obra3D[] = [
     recorrer: true,
     mirar: "Plane.004",
   },
+  {
+    slug: "scenario-1",
+    periodo: "2026",
+    anio: 2026,
+    tipo: "3d",
+    titulo: { es: "scenario_1", en: "scenario_1" },
+    tecnica: { es: "Técnica", en: "Technique" },
+    materiales: { es: "Materiales", en: "Materials" },
+    dimensiones: { es: "Medidas", en: "Dimensions" },
+    descripcion: {
+      es: "Descripción",
+      en: "Description",
+    },
+    modelo: "/models/scenario_1.glb",
+    formato: "glb",
+  },
 ];
 
 export function todasLasObras(): Obra[] {

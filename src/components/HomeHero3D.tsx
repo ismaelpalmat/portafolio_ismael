@@ -13,7 +13,8 @@ const MODELOS: Array<{ slug: string; modelo: string; formato: "obj" | "glb"; dis
   { slug: "buildings-brutalist-1", modelo: "/models/Buildings_Brutalist_1.glb", formato: "glb", distancia: 4 },
   { slug: "boxer-gold", modelo: "/models/Boxer_gold.glb", formato: "glb", distancia: 4 },
   { slug: "boxer-helmet", modelo: "/models/Boxer_helmet_2.glb", formato: "glb", distancia: 4 },
-  { slug: "gallery-map-1", modelo: "/models/Gallery+_map_1.glb", formato: "glb", distancia: 4 }
+  { slug: "gallery-map-1", modelo: "/models/Gallery+_map_1.glb", formato: "glb", distancia: 4 },
+  { slug: "scenario-1", modelo: "/models/scenario_1.glb", formato: "glb", distancia: 4 }
 ];
 
 let eleccion: number | null = null;
