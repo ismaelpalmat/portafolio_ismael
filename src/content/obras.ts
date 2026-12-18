@@ -600,11 +600,11 @@ export const OBRAS_3D: Obra3D[] = [
     mirar: "Plane.004",
   },
   {
-    slug: "scenario-1",
+    slug: "scenario-2",
     periodo: "2026",
     anio: 2026,
     tipo: "3d",
-    titulo: { es: "scenario_1", en: "scenario_1" },
+    titulo: { es: "scenario_2", en: "scenario_2" },
     tecnica: { es: "Técnica", en: "Technique" },
     materiales: { es: "Materiales", en: "Materials" },
     dimensiones: { es: "Medidas", en: "Dimensions" },
@@ -612,8 +612,9 @@ export const OBRAS_3D: Obra3D[] = [
       es: "Descripción",
       en: "Description",
     },
-    modelo: "/models/scenario_1.glb",
+    modelo: "/models/scenario_2.glb",
     formato: "glb",
+    imagen: "/imagenes/scenario_2_CINEMA_1.png",
   },
 ];
 

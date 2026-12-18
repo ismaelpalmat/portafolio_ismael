@@ -39,12 +39,21 @@ export interface Obra3D {
   descripcion: LocalizedText;
   modelo: string;
   formato: "obj" | "stl" | "glb";
+  imagen?: string;
   destacada?: boolean;
   recorrer?: boolean;
   mirar?: string;
 }
 
 export type Obra = ObraPictorica | Obra3D;
+
+export type BloqueBitacora =
+  | { tipo: "seccion"; titulo: LocalizedText; parrafos: LocalizedText[] }
+  | { tipo: "foto"; src: string; alt: LocalizedText; pie?: LocalizedText };
+
+export interface Bitacora {
+  bloques: BloqueBitacora[];
+}
 
 export function esLocalizado(v: unknown): v is LocalizedText {
   if (typeof v !== "object" || v === null) {
