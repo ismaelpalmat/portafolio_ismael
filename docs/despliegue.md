@@ -23,3 +23,8 @@ tags: [docs, despliegue]
 ## Checklist visual del preview
 
 Drag y zoom en el 3D de la home, carrusel con teclado, switch ES/EN conservando ruta, home sin scroll en desktop, pie visible, menú centrado.
+
+## Ver también
+
+- [[AGENTS|Reglas para agentes]] — invariantes que verifica el CI.
+- [[docs/indice|Mapa de documentación]].

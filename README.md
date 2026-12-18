@@ -34,3 +34,5 @@ Next.js 16 (App Router) · React 19 · TypeScript · Tailwind CSS 4 · next-intl
 - [docs/contenido.md](docs/contenido.md) — cómo sumar obra, fotos y modelos
 - [docs/diseno.md](docs/diseno.md) — tokens, clases y pendientes visuales
 - [docs/despliegue.md](docs/despliegue.md) — GitHub Pages + CI + rollback
+- [docs/prompt-viewer-3d.md](docs/prompt-viewer-3d.md) — spec del visor 3D
+- [AGENTS.md](AGENTS.md) — reglas para agentes
